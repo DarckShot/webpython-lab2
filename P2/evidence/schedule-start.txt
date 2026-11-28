@@ -1,0 +1,25 @@
+ Container webpython-lab2-hermes  Creating
+ Container webpython-lab2-hermes  Created
+ Container webpython-lab2-hermes  Starting
+ Container webpython-lab2-hermes  Started
+⚠ install out of sync (pnpm: not installed or outdated) — this docker-managed install must rebuild the artifact to fix
+Created job: 681048bb1368
+  Name: pypi-stack-snapshot
+  Schedule: every 1m
+  Script: pypi_snapshot.py
+  Mode: no-agent (script stdout delivered directly)
+  Next run: 2026-11-28T22:30:42.702243+00:00
+⚠ install out of sync (pnpm: not installed or outdated) — this docker-managed install must rebuild the artifact to fix
+
+┌─────────────────────────────────────────────────────────────────────────┐
+│                         Scheduled Jobs (profile: default)               │
+└─────────────────────────────────────────────────────────────────────────┘
+
+  681048bb1368 [active]
+    Name:      pypi-stack-snapshot
+    Schedule:  every 1m
+    Repeat:    0/3
+    Next run:  2026-11-28T22:30:42.702243+00:00
+    Deliver:   local
+    Script:    pypi_snapshot.py
+    Mode:      no-agent (script stdout delivered directly)

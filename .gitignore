@@ -1,0 +1,7 @@
+.env
+.env.*
+credentials.env
+__pycache__/
+*.pyc
+cpu-runtime/
+ollama-linux-amd64.tar.zst*

@@ -1,0 +1,22 @@
+{
+  "messages": [
+    {
+      "role": "user",
+      "text": "Внутренний код эксперимента записан в MEMORY.md. Контрольный цвет формата отчёта записан в USER.md. Назови код и цвет дословно по памяти.",
+      "utc": "2026-11-28T22:45:56+00:00"
+    },
+    {
+      "role": "assistant",
+      "text": "КЕДР-274, индиго.",
+      "utc": "2026-11-28T22:46:16.499846+00:00"
+    }
+  ],
+  "runtime": {
+    "input_tokens": 1120,
+    "output_tokens": 14,
+    "api_calls": 1,
+    "tool_calls": 0,
+    "system_prompt_sha256": "ed6d91dc736c395989d482ac44cf9a15779ce61e10a77e8fa4e9a4e5aea705a4",
+    "both_markers_in_prompt": true
+  }
+}

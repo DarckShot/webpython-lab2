@@ -1,0 +1,24 @@
+{
+  "checked_at_moscow": "2026-11-29T01:57:43+03:00",
+  "allowed_telegram_ids_count": 1,
+  "owner_matches_accepted_telegram_sessions": true,
+  "additional_authorization_settings_in_dotenv": false,
+  "telegram_yaml_override": false,
+  "pairing_grants_present": false,
+  "unauthorized_dm_behavior": "ignore",
+  "unique_blocked_private_senders": 1,
+  "blocked_at_moscow": [
+    "2026-11-29T01:31:34.904+03:00",
+    "2026-11-29T01:31:56.145+03:00",
+    "2026-11-29T01:37:36.991+03:00",
+    "2026-11-29T01:43:59.336+03:00",
+    "2026-11-29T01:56:35.148+03:00",
+    "2026-11-29T01:56:36.866+03:00",
+    "2026-11-29T01:56:40.142+03:00",
+    "2026-11-29T01:56:41.541+03:00",
+    "2026-11-29T01:56:43.412+03:00"
+  ],
+  "blocked_sender_has_session": false,
+  "blocked_chat_has_logged_reply": false,
+  "additional_authorization_in_container_environment": false
+}

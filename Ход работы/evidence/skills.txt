@@ -1,0 +1,8 @@
+⚠ install out of sync (pnpm: not installed or outdated) — this docker-managed install must rebuild the artifact to fix
+            Installed Skills (enabled only)
+┏━━━━━━━━━━━━━━━┳━━━━━━━━━━┳━━━━━━━━┳━━━━━━━┳━━━━━━━━━┓
+┃ Name          ┃ Category ┃ Source ┃ Trust ┃ Status  ┃
+┡━━━━━━━━━━━━━━━╇━━━━━━━━━━╇━━━━━━━━╇━━━━━━━╇━━━━━━━━━┩
+│ release-watch │          │ local  │ local │ enabled │
+└───────────────┴──────────┴────────┴───────┴─────────┘
+0 hub-installed, 0 builtin, 1 local — 1 enabled shown

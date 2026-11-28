@@ -1,0 +1,27 @@
+{
+  "skill": "release-watch",
+  "trigger": "Сделай один снимок версий Python-стека по навыку release-watch.",
+  "terminal_arguments": {
+    "command": "python3 /opt/data/scripts/pypi_snapshot.py",
+    "background": false,
+    "notify": false
+  },
+  "tool_exit_code": 0,
+  "tool_calls": 1,
+  "summary": {
+    "run_id": "2026-11-28T225128.389Z-i78xmh4b",
+    "status": "ok",
+    "rows": 3
+  },
+  "snapshot_seconds": 8.991612,
+  "csv_sha256": "a4d910938a6886353a67e78bda82648624fe9c8d9aa73e787f2fbbb71f74ead4",
+  "conversation_seconds": 99.269,
+  "tokens": {
+    "input": 10745,
+    "output": 102,
+    "total": 10847,
+    "cache_read": 7609,
+    "cache_write": 0
+  },
+  "exit_code": 0
+}

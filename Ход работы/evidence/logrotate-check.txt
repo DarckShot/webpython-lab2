@@ -1,0 +1,17 @@
+warning: logrotate in debug mode does nothing except printing debug messages!  Consider using verbose mode (-v) instead if this is not what you want.
+
+reading config file /etc/logrotate.d/webpython-lab2-hermes
+Reading state from file: /var/lib/logrotate/status
+state file /var/lib/logrotate/status does not exist
+Allocating hash table for state file, size 64 entries
+
+Handling 1 logs
+
+rotating pattern: /var/lib/webpython-lab2/hermes/logs/*.log  after 1 days (7 rotations)
+empty log files are not rotated, log files >= 5242880 are rotated earlier, old logs are removed
+switching euid from 0 to 10001 and egid from 0 to 10001 (pid 2577)
+considering log /var/lib/webpython-lab2/hermes/logs/agent.log
+Creating new state
+  Now: 2026-11-28 22:49
+  Last rotated at 2026-11-28 22:00
+  log does not need rotating (log has already been rotated)

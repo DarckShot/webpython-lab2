@@ -1,0 +1,23 @@
+⚠ install out of sync (pnpm: not installed or outdated) — this docker-managed install must rebuild the artifact to fix
+Created job: 6e0f78157b28
+  Name: pypi-stack-snapshot-daily
+  Schedule: 0 9 * * *
+  Script: pypi_snapshot.py
+  Mode: no-agent (script stdout delivered directly)
+  Timezone: Europe/Moscow (schedule runs on this zone's wall clock)
+  Next run: 2026-11-29T09:00:00+03:00
+⚠ install out of sync (pnpm: not installed or outdated) — this docker-managed install must rebuild the artifact to fix
+
+┌─────────────────────────────────────────────────────────────────────────┐
+│                         Scheduled Jobs (profile: default)               │
+└─────────────────────────────────────────────────────────────────────────┘
+
+  6e0f78157b28 [active]
+    Name:      pypi-stack-snapshot-daily
+    Schedule:  0 9 * * *
+    Repeat:    ∞
+    Next run:  2026-11-29T09:00:00+03:00
+    Deliver:   local
+    Script:    pypi_snapshot.py
+    Mode:      no-agent (script stdout delivered directly)
+    Timezone:  Europe/Moscow

@@ -1,0 +1,32 @@
+[
+  {
+    "job_id": "681048bb1368",
+    "source": "builtin",
+    "status": "completed",
+    "delivery_outcome": "suppressed",
+    "scheduled_instant": "2026-11-28T22:30:42.702243+00:00",
+    "claimed_at": "2026-11-28T22:30:57.774078+00:00",
+    "started_at": "2026-11-28T22:30:57.841349+00:00",
+    "finished_at": "2026-11-28T22:31:24.168810+00:00"
+  },
+  {
+    "job_id": "681048bb1368",
+    "source": "builtin",
+    "status": "completed",
+    "delivery_outcome": "suppressed",
+    "scheduled_instant": "2026-11-28T22:32:24.155539+00:00",
+    "claimed_at": "2026-11-28T22:32:57.769380+00:00",
+    "started_at": "2026-11-28T22:32:57.836167+00:00",
+    "finished_at": "2026-11-28T22:33:07.517730+00:00"
+  },
+  {
+    "job_id": "681048bb1368",
+    "source": "builtin",
+    "status": "completed",
+    "delivery_outcome": "suppressed",
+    "scheduled_instant": "2026-11-28T22:34:07.505829+00:00",
+    "claimed_at": "2026-11-28T22:34:57.766850+00:00",
+    "started_at": "2026-11-28T22:34:57.817948+00:00",
+    "finished_at": "2026-11-28T22:34:59.360668+00:00"
+  }
+]

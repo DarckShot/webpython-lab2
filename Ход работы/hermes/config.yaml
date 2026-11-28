@@ -1,0 +1,22 @@
+model:
+  provider: custom
+  default: lab-qwen35
+  base_url: http://ollama:11434/v1
+  api_key: ollama
+  context_length: 65536
+agent:
+  max_turns: 8
+  reasoning_effort: none
+  system_prompt: Отвечай по-русски и кратко. Если спрашивают о фактах из памяти, приведи соответствующие сохранённые значения.
+terminal:
+  backend: local
+  cwd: /opt/data/workspace
+web:
+  backend: firecrawl
+  extract_backend: firecrawl
+memory:
+  memory_enabled: true
+  user_profile_enabled: true
+unauthorized_dm_behavior: ignore
+platform_toolsets:
+  telegram: []

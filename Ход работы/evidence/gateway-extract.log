@@ -1,0 +1,18 @@
+2026-11-28 22:29:54,305 INFO gateway.run: Starting Hermes Gateway...
+2026-11-28 22:29:55,494 INFO gateway.run: ✓ telegram connected
+2026-11-28 22:29:55,901 INFO gateway.run: Gateway running with 1 platform(s)
+2026-11-28 22:29:57,474 INFO gateway.run: Model context warmed: lab-qwen35 -> 65536 tokens (config)
+2026-11-28 22:29:57,676 INFO gateway.run: Cron scheduler will tick 1 profile(s): ['default']
+2026-11-28 22:31:34,904 WARNING hermes_plugins.platforms__telegram.adapter: [Telegram] Blocked unauthorized user [ID] in chat [ID]
+2026-11-28 22:31:56,145 WARNING hermes_plugins.platforms__telegram.adapter: [Telegram] Blocked unauthorized user [ID] in chat [ID]
+2026-11-28 22:37:36,991 WARNING hermes_plugins.platforms__telegram.adapter: [Telegram] Blocked unauthorized user [ID] in chat [ID]
+2026-11-28 22:38:24,579 INFO gateway.run: Starting Hermes Gateway...
+2026-11-28 22:38:26,499 INFO gateway.run: Model context warmed: lab-qwen35 -> 65536 tokens (config)
+2026-11-28 22:38:35,358 INFO gateway.run: ✓ telegram connected
+2026-11-28 22:38:35,477 INFO gateway.run: Gateway running with 1 platform(s)
+2026-11-28 22:38:37,778 INFO gateway.run: Cron scheduler will tick 1 profile(s): ['default']
+2026-11-28 22:42:06,765 INFO gateway.run: inbound message: platform=telegram user=h:658ab9cc3c chat=h:658ab9cc3c msg_len=104 reply_to_id=None
+2026-11-28 22:42:09,982 INFO gateway.run: response ready: platform=telegram chat= [ID] session=agent:main:telegram:dm: [ID] time=3.2s api_calls=1 response=33 chars
+2026-11-28 22:43:59,336 WARNING hermes_plugins.platforms__telegram.adapter: [Telegram] Blocked unauthorized user [ID] in chat [ID]
+2026-11-28 22:46:16,576 INFO gateway.run: response ready: platform=telegram chat= [ID] session=agent:main:telegram:dm: [ID] time=19.3s api_calls=1 response=17 chars
+2026-11-28 22:46:16,619 INFO gateway.platforms.base: [Telegram] Sending response (17 chars) to  [ID]

@@ -1,0 +1,36 @@
+#cloud-config
+disable_root: true
+ssh_pwauth: false
+ssh_deletekeys: false
+users:
+  - name: labadmin
+    sudo: ALL=(ALL) NOPASSWD:ALL
+    shell: /bin/bash
+    ssh_authorized_keys:
+      - __ADMIN_PUBLIC_KEY__
+  - name: labagent
+    uid: 10001
+    shell: /usr/sbin/nologin
+    lock_passwd: true
+package_update: true
+package_upgrade: true
+write_files:
+  - path: /etc/ssh/sshd_config.d/04-lab2.conf
+    permissions: '0644'
+    content: |
+      PermitRootLogin no
+      KbdInteractiveAuthentication no
+packages:
+  - docker.io
+  - docker-compose-v2
+  - ufw
+  - logrotate
+runcmd:
+  - [ufw, default, deny, incoming]
+  - [ufw, default, allow, outgoing]
+  - [ufw, allow, '22/tcp']
+  - [ufw, --force, enable]
+  - [systemctl, enable, --now, docker]
+  - [systemctl, enable, --now, ssh.socket]
+  - [systemctl, restart, ssh.socket]
+  - "ss -lntp | grep ':22 ' > /dev/ttyS0"

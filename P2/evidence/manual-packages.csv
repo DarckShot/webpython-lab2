@@ -1,0 +1,4 @@
+project,version,requires_python,source
+django,6.1.3,>=3.12,https://pypi.org/pypi/django/json
+fastapi,0.165.0,>=3.11,https://pypi.org/pypi/fastapi/json
+uvicorn,0.55.0,>=3.11,https://pypi.org/pypi/uvicorn/json

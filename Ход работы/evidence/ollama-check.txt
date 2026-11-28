@@ -1,0 +1,12 @@
+Version: {'version': '0.40.19'}
+Quantization: Q8_0
+Native metadata: {'qwen35.context_length': 262144}
+Parameters: num_thread                     2
+presence_penalty               1.5
+temperature                    0
+top_k                          20
+top_p                          0.95
+num_ctx                        65536
+Response: LAB2-OLLAMA-OK time_seconds: 95.164
+Tokens: 22 8
+Runtime: {'models': [{'name': 'lab-qwen35:latest', 'model': 'lab-qwen35:latest', 'size': 1832900359, 'digest': '311d4b70f42535fef10aa2bf4bd7e9931a9fa2c324d103ccdb6230595c6d4c58', 'details': {'parent_model': '', 'format': 'gguf', 'family': 'qwen35', 'families': ['qwen35'], 'parameter_size': '752.39M', 'quantization_level': 'Q8_0'}, 'expires_at': '2026-11-28T22:36:42.859897064Z', 'size_vram': 0, 'context_length': 65536, 'runner': 'llamacpp'}]}
