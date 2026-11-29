@@ -32,7 +32,7 @@ sudo install -m700 -o labagent -g labagent ../P2/release-watch/pypi_snapshot.py 
 sudo install -m644 hermes-logrotate.conf /etc/logrotate.d/webpython-lab2-hermes
 ```
 
-Для Telegram создают отдельного бота через BotFather. `telegram-setup.py` получает токен скрытым вводом, сопоставляет одноразовое сообщение с ID владельца и записывает два параметра в закрытый файл на хосте. Установите этот файл в `/var/lib/webpython-lab2/hermes/.env` гостя с владельцем `labagent` и режимом `600`. Указывается один ID в `TELEGRAM_ALLOWED_USERS`. Политика общего доступа остаётся выключенной. Если локальный DNS недоступен, Compose использует проверенный на стенде резервный IP Telegram с проверкой TLS по исходному имени.
+Для Telegram создают отдельного бота через BotFather. `telegram-setup.py` получает токен скрытым вводом, сопоставляет одноразовое сообщение с ID владельца и записывает два параметра в закрытый файл на хосте. До запуска gateway установите этот файл в `/var/lib/webpython-lab2/hermes/.env` гостя с владельцем `labagent` и режимом `600`. Указывается один ID в `TELEGRAM_ALLOWED_USERS`. Политика общего доступа остаётся выключенной. В Compose указан резервный IP Telegram, который на стенде использовали после тайм-аута стандартного маршрута. TLS проверяется по исходному имени.
 
 Для выбранного локального Ollama используется модель без облачной авторизации. `Modelfile` задаёт окно, температуру и число потоков. После запуска Ollama и загрузки модели команды настройки Hermes выполняются в контейнере с тем же bind mount, который подключается к шлюзу.
 
@@ -58,6 +58,14 @@ sudo docker compose exec -T hermes /opt/hermes/.venv/bin/hermes cron create 'eve
   --name pypi-stack-snapshot --no-agent --script pypi_snapshot.py --deliver local --repeat 3
 ```
 
-Дождитесь трёх запусков от gateway. Сравните результаты в `/opt/data/cron/output/` с `/opt/data/pypi-runs/`. Для регулярной работы заведите одно задание с расписанием `0 9 * * *`, параметрами `--timezone Europe/Moscow --catch-up off` и доставкой `local`. Для отмены используйте `hermes cron pause <id>`.
+Дождитесь трёх запусков от gateway. Сравните результаты в `/opt/data/cron/output/` с `/opt/data/pypi-runs/`. По завершении серии проверьте `hermes cron list`. Если ежедневная задача ещё не создана, настройте её в том же контейнере.
+
+```bash
+sudo docker compose exec -T hermes /opt/hermes/.venv/bin/hermes cron create '0 9 * * *' \
+  --name pypi-stack-snapshot-daily --timezone Europe/Moscow --catch-up off \
+  --no-agent --script pypi_snapshot.py --deliver local
+```
+
+Для временной остановки используйте `hermes cron pause <id>`.
 
 Драйвер Docker `json-file` ограничивает журналы каждого контейнера тремя файлами по 5 МБ. Для файловых журналов Hermes гостевая служба logrotate проверяет ротацию ежедневно. Архивы сжимаются, лимит архива — 7 файлов, возраст при ротации — до 7 дней. Логи краткого эксперимента скопированы в папки доказательств.

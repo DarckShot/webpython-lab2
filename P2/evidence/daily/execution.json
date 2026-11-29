@@ -1,0 +1,11 @@
+{
+  "id": "3485123f79e54987a5a2312914a5a10c",
+  "job_id": "6e0f78157b28",
+  "source": "builtin",
+  "status": "completed",
+  "delivery_outcome": "suppressed",
+  "scheduled_instant": "2026-11-29T06:00:00+00:00",
+  "claimed_at": "2026-11-29T06:00:37.973264+00:00",
+  "started_at": "2026-11-29T06:00:38.010283+00:00",
+  "finished_at": "2026-11-29T06:00:55.345357+00:00"
+}

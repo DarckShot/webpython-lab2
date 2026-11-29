@@ -84,6 +84,16 @@ class LabEvidence(unittest.TestCase):
         self.assertEqual(len(executions), len(runs))
         self.assertEqual(len(cron_outputs), len(runs))
         self.assertEqual(len({event["job_id"] for event in executions}), 1)
+        daily = EVIDENCE / "daily"
+        daily_event = read_json(daily / "execution.json")
+        self.assertNotIn(daily_event["job_id"], {event["job_id"] for event in executions})
+        daily_header, daily_stdout = (daily / "cron-output.md").read_text().split("\n---\n", 1)
+        self.assertIn(f'**Job ID:** {daily_event["job_id"]}', daily_header)
+        self.assertIn("**Mode:** no_agent (script)", daily_header)
+        daily_report = json.loads(daily_stdout)
+        cron_outputs[daily_report["run_id"]] = daily_report
+        runs.append(daily / daily_report["run_id"] / "run.json")
+        executions.append(daily_event)
         self.assertEqual(len({event["scheduled_instant"] for event in executions}), len(runs))
         for path, event in zip(runs, executions, strict=True):
             with self.subTest(run=path.parent.name):
